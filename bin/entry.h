@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_F29C77B4
+#define PL_ENTRY_H_F29C77B4
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "beyond-compare-2026-45424ca9"
+#define PL_VER "5.2.8"
 
 struct pl_module;
 
