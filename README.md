@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Beyond Compare 2026 logo" width="96"></p>
 <h1 align="center">Beyond Compare 2026</h1>
 <p align="center">Folder and text comparison tool for Windows that shows differences side by side, merges changes and keeps two directories in sync</p>
-<p align="center"><b>Beyond Compare 2026 5.2.8 Build 33052 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Beyond Compare 2026 5.2.8 Build 33052 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-5.2.8.33052-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ Text sessions align lines and highlight word-level changes, with rules for white
 
 ## Screenshots
 
-![Beyond Compare text compare session in dark theme with side-by-side files and highlighted differences](screenshots/bc_text_compare.png)
+![Beyond Compare text compare session in dark theme with side-by-side files and highlighted differences](screenshots/beyond-compare-2026-2.png)
 
-![Beyond Compare folder compare session showing two directory trees with colour-coded differences](screenshots/bc_folder_compare.png)
+![Beyond Compare folder compare session showing two directory trees with colour-coded differences](screenshots/beyond-compare-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Text compare:** Lines are aligned side by side, with inline highlighting of the words that changed. Rules can ignore whitespace, line endings, case and comments, and both sides stay editable so a merge can be finished by hand.
-
 - **Folder compare:** Two directory trees are compared recursively using size, timestamp or CRC32 rules. Colours separate newer, older, orphan and equal items, filters hide build folders and temp files, and the preview pane shows the diff of the selected pair.
-
 - **Merge and sync:** Changes move with Copy Left/Right, or all at once through Mirror, Update and Two-way Sync. The folder merge view shows the resulting tree before anything is written, and a sync can delete orphans only when you ask for it.
-
 - **Picture, table and hex views:** Image sessions show pixel differences and overlays, table sessions compare CSV and Excel sheets cell by cell, and hex sessions line up binaries byte by byte with an ASCII column. MP3 tags and version resources can be compared too.
-
 - **Command line and scripting:** A script file can load sessions, apply filters, select files, copy, delete and run a sync, then exit with a status code. That makes Beyond Compare usable from batch files and CI steps without opening a window.
-
 - **Explorer and drag-and-drop:** Right-click a file or folder and pick Compare With, or drag two items onto the window. Sessions remember their rules and layout, and snapshots let you return to an earlier state of a comparison.
-
 - **Remote sessions:** Pro builds open FTP, SFTP, WebDAV and cloud storage (Dropbox, Google Drive, OneDrive, Amazon S3) as ordinary folder sessions, so server deploys can be compared with the local build tree.
-
 - **Interface and portability:** Light and dark themes, configurable colours and fonts, per-session settings, and a portable install that keeps its profile in the program folder. A 30-day trial covers every feature.
 
-## How it works
+## What's new in 5.2.8 Build 33052
+
+- **Text compare**
+- **Folder compare**
+- **Merge and sync**
+- **Picture, table and hex views**
+
+## How to install
 
 1. Press the download button on this page and save the Windows installer from our download page.
 2. Run the setup and pick the editions to register for file and folder comparison; both can be opened from the Start menu.
@@ -128,6 +131,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: beyond compare 2026 · beyond compare 2026 free download · beyond compare 2026 full version · beyond compare 2026 offline installer · beyond compare 2026 windows 11 · beyond compare 2026 windows 10 · beyond compare 2026 setup · beyond compare 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
