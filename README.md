@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_beyond-compare-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Beyond Compare 2026 is the current 5.2.8 build (33052) of Scooter Software's comparison tool for Windows. It opens two files, two folders or two servers next to each other, marks every difference by colour and lets you copy or merge changes one item at a time. Teams use it for releasing code, checking backups and comparing build outputs.
@@ -25,7 +25,7 @@ Text sessions align lines and highlight word-level changes, with rules for white
 ![Beyond Compare folder compare session showing two directory trees with colour-coded differences](screenshots/beyond-compare-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_beyond-compare-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -129,7 +129,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_beyond-compare-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
