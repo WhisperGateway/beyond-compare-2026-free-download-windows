@@ -30,7 +30,6 @@ Text sessions align lines and highlight word-level changes, with rules for white
 
 ## Features
 
-
 - **Text compare:** Lines are aligned side by side, with inline highlighting of the words that changed. Rules can ignore whitespace, line endings, case and comments, and both sides stay editable so a merge can be finished by hand.
 - **Folder compare:** Two directory trees are compared recursively using size, timestamp or CRC32 rules. Colours separate newer, older, orphan and equal items, filters hide build folders and temp files, and the preview pane shows the diff of the selected pair.
 - **Merge and sync:** Changes move with Copy Left/Right, or all at once through Mirror, Update and Two-way Sync. The folder merge view shows the resulting tree before anything is written, and a sync can delete orphans only when you ask for it.
@@ -119,7 +118,6 @@ Use the download button on this page — it opens the Beyond Compare 2026 5.2.8 
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -131,9 +129,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_beyond-compare-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: beyond compare 2026 · beyond compare 2026 free download · beyond compare 2026 full version · beyond compare 2026 offline installer · beyond compare 2026 windows 11 · beyond compare 2026 windows 10 · beyond compare 2026 setup · beyond compare 2026 x64*
 
 ## Credits
 
